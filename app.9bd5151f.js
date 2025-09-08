@@ -9,4 +9,4 @@ var t,e=arguments[3];!function(e,r){"object"==typeof exports&&"object"==typeof m
 },{"handlebars/dist/handlebars.runtime":"pAws"}],"A2T1":[function(require,module,exports) {
 "use strict";var e=t(require("./movie.json")),r=t(require("./movie-template.hbs"));function t(e){return e&&e.__esModule?e:{default:e}}var u=document.querySelector(".movie-list");u.innerHTML=(0,r.default)({movie:e.default});
 },{"./movie.json":"TveW","./movie-template.hbs":"wWBw"}]},{},["A2T1"], null)
-//# sourceMappingURL=c:/Program%20Files/Git/js-part4-lesson7/app.9bd5151f.js.map
+//# sourceMappingURL=/Js-Part4-Lesson7/app.9bd5151f.js.map
