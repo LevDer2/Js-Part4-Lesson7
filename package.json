@@ -4,7 +4,7 @@
   "description": "",
   "scripts": {
     "dev": "npx parcel src/index.html",
-    "build": "parcel build src/index.html --public-url /js-part4-lesson7/",
+    "build": "parcel build src/index.html --public-url /Js-Part4-Lesson7/",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
