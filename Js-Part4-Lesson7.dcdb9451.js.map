@@ -1,0 +1,1 @@
+{"mappings":"ACAA,QAAQ,GAAG,CAAC","sources":["<anon>","src/app.js"],"sourcesContent":["var $e73bf42412feb220$exports = {};\nconsole.log(\"lox\");\n\n\n//# sourceMappingURL=Js-Part4-Lesson7.dcdb9451.js.map\n","console.log(\"lox\");\r\n"],"names":["console","log"],"version":3,"file":"Js-Part4-Lesson7.dcdb9451.js.map"}
